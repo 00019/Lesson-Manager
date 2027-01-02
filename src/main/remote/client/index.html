@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Lesson whiteboard</title>
+        <link rel="stylesheet" href="/styles.css" />
+    </head>
+    <body>
+        <header>
+            <input id="color" type="color" value="#1d2736" aria-label="Pen color" />
+            <button id="pen" class="on">Pen</button>
+            <button id="eraser">Eraser</button>
+            <button id="undo">Undo</button>
+            <label>Add photo<input id="photo" type="file" accept="image/*" hidden /></label>
+            <span id="status">Connecting</span>
+        </header>
+        <main><canvas id="board" width="1600" height="900"></canvas></main>
+        <script src="/client.js"></script>
+    </body>
+</html>

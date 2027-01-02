@@ -1,0 +1,47 @@
+body {
+    min-width: 0;
+}
+
+.connection-banner {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 900;
+    padding: 10px;
+    text-align: center;
+    background: #bd4545;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .workspace {
+        overflow-y: auto;
+    }
+
+    .workspace-body {
+        display: flex;
+        flex: none;
+        flex-direction: column;
+    }
+
+    .board-area {
+        order: -1;
+        padding: 8px;
+    }
+
+    .board-frame {
+        width: 100%;
+    }
+
+    .board-strip {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .board-thumb {
+        flex: 0 0 140px;
+    }
+
+    .side-panel {
+        overflow: visible;
+    }
+}

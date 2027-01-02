@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #202b3b;
+    color: white;
+}
+header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px;
+    align-items: center;
+}
+button,
+label {
+    font: inherit;
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: #35465e;
+    color: white;
+}
+button.on {
+    background: #6689bd;
+}
+main {
+    padding: 0 8px 8px;
+}
+canvas {
+    display: block;
+    width: 100%;
+    max-width: calc((100vh - 80px) * 16 / 9);
+    margin: auto;
+    background: white;
+    touch-action: none;
+}

@@ -1,0 +1,237 @@
+.settings-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    max-width: 900px;
+}
+
+.settings-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.settings-section > h2 {
+    font-size: 18px;
+    font-weight: 650;
+}
+
+.settings-description {
+    color: #788393;
+    font-size: 13px;
+    margin-top: -8px;
+}
+
+.settings-card {
+    background: white;
+    border: 1px solid #e6eaf0;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.settings-card h2,
+.settings-card h3 {
+    font-size: 15px;
+    font-weight: 650;
+}
+
+.settings-card p {
+    color: #788393;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.settings-card label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.settings-card select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dce2e9;
+    border-radius: 6px;
+    background: white;
+    color: #202938;
+    font: inherit;
+}
+
+.settings-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.settings-card-header > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.connection-status {
+    flex-shrink: 0;
+    border-radius: 20px;
+    background: #f1f3f5;
+    color: #64748b;
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.connection-status.connected {
+    background: #e7f5eb;
+    color: #287344;
+}
+
+.connected-account {
+    color: #365d94 !important;
+    font-weight: 600;
+}
+
+.settings-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.settings-note {
+    font-size: 12px !important;
+    color: #8993a1 !important;
+}
+
+.settings-success {
+    color: #287344;
+    background: #e7f5eb;
+    border: 1px solid #c8e8d1;
+    border-radius: 7px;
+    padding: 10px 13px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.settings-folder-row {
+    display: flex;
+    gap: 8px;
+}
+
+.settings-folder-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+.settings-folder-row button {
+    flex-shrink: 0;
+}
+
+.settings-toggle {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+    font-weight: 400 !important;
+}
+
+.settings-toggle input {
+    width: auto;
+    margin: 0;
+}
+
+.settings-path {
+    padding: 9px;
+    background: #f5f6f8;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+.settings-subheading {
+    margin-top: 13px;
+}
+
+.settings-save-bar {
+    max-width: 900px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 22px;
+    padding-bottom: 30px;
+}
+
+.settings-save-bar button {
+    min-width: 140px;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.nav-item {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: inherit;
+}
+
+:root[data-theme='dark'] body {
+    background: #171d27;
+    color: #e5eaf1;
+}
+
+:root[data-theme='dark'] .student-panel,
+:root[data-theme='dark'] .form-panel,
+:root[data-theme='dark'] .settings-card,
+:root[data-theme='dark'] .confirmation-modal {
+    background: #222c3a;
+    border-color: #354154;
+    color: #e5eaf1;
+}
+
+:root[data-theme='dark'] input,
+:root[data-theme='dark'] select,
+:root[data-theme='dark'] .topic-rename-input {
+    background: #182230;
+    color: #e5eaf1;
+    border-color: #46546a;
+}
+
+:root[data-theme='dark'] .student-row,
+:root[data-theme='dark'] .topic-row,
+:root[data-theme='dark'] .lesson-row {
+    border-color: #354154;
+}
+
+:root[data-theme='dark'] .student-count,
+:root[data-theme='dark'] .settings-path {
+    background: #182230;
+    border-color: #354154;
+    color: #cbd5e1;
+}
+
+:root[data-theme='dark'] .lesson-student-tag {
+    background: #354154;
+    color: #e5eaf1;
+}
+
+:root[data-theme='dark'] .student-selection {
+    border-color: #46546a;
+}
+
+:root[data-theme='dark'] .secondary-button,
+:root[data-theme='dark'] .cancel-button {
+    background: #354154;
+    color: #dbeafe;
+}
+
+:root[data-theme='dark'] .settings-card select {
+    background: #182230;
+    color: #e5eaf1;
+}
+
+:root[data-theme='dark'] .confirmation-modal p {
+    color: #aab6c5;
+}
